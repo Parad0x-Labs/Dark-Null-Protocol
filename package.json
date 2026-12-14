@@ -195,7 +195,7 @@
   },
   "devDependencies": {
     "circomlib": "^2.0.5",
-    "snarkjs": "^0.7.5"
+    "snarkjs": "^0.8.0"
   },
   "overrides": {
     "bfj": "9.1.3",
